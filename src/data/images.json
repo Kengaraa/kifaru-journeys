@@ -1,0 +1,67 @@
+{
+  "hero": {
+    "id": "photo-1516426122078-c23e76319801",
+    "alt": "Acacia trees and wildlife on the East African savanna at golden hour",
+    "position": "50% 55%"
+  },
+  "lionPride": {
+    "id": "photo-1535941339077-2dd1c7963098",
+    "alt": "Lions resting on the open plains of East Africa",
+    "position": "50% 50%"
+  },
+  "lion": {
+    "id": "photo-1547471080-7cc2caa01a7e",
+    "alt": "A lion in the grass of the African savanna",
+    "position": "50% 40%"
+  },
+  "elephant": {
+    "id": "photo-1523805009345-7448845a9e53",
+    "alt": "An African elephant walking across open ground",
+    "position": "50% 50%"
+  },
+  "elephantHerd": {
+    "id": "photo-1504173010664-32509aeebb62",
+    "alt": "A herd of elephants moving across the plains",
+    "position": "50% 50%"
+  },
+  "zebra": {
+    "id": "photo-1535338454770-8be927b5a00b",
+    "alt": "Zebras grazing on the savanna",
+    "position": "50% 50%"
+  },
+  "giraffe": {
+    "id": "photo-1549366021-9f761d450615",
+    "alt": "Giraffes standing among acacia trees",
+    "position": "50% 40%"
+  },
+  "leopard": {
+    "id": "photo-1564760055775-d63b17a55c44",
+    "alt": "A leopard in the African bush",
+    "position": "50% 45%"
+  },
+  "savanna": {
+    "id": "photo-1489392191049-fc10c97e64b6",
+    "alt": "Wide African savanna landscape under a big sky",
+    "position": "50% 50%"
+  },
+  "vehicle": {
+    "id": "photo-1516026672322-bc52d61a55d5",
+    "alt": "A safari vehicle on a game drive across the plains",
+    "position": "50% 55%"
+  },
+  "beach": {
+    "id": "photo-1507525428034-b723cf961d3e",
+    "alt": "A white sand beach and turquoise sea on the Indian Ocean coast",
+    "position": "50% 55%"
+  },
+  "tent": {
+    "id": "photo-1504280390367-361c6d9f38f4",
+    "alt": "A tent glowing at dusk in the wilderness",
+    "position": "50% 55%"
+  },
+  "lodge": {
+    "id": "photo-1566073771259-6a8506099945",
+    "alt": "A resort-style lodge with a pool and lounge terrace",
+    "position": "50% 55%"
+  }
+}

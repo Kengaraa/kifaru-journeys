@@ -1,0 +1,175 @@
+@import "tailwindcss";
+
+/* ------------------------------------------------------------------
+   Design tokens. Everything visual hangs off these values, so the
+   whole site can be re-themed from this one block.
+------------------------------------------------------------------- */
+@theme {
+  --font-display: "Fraunces Variable", Georgia, "Times New Roman", serif;
+  --font-sans: "Instrument Sans Variable", ui-sans-serif, system-ui, -apple-system, "Segoe UI", sans-serif;
+
+  /* Forest: the brand's deep greens */
+  --color-forest-950: #0b1a13;
+  --color-forest-900: #11281d;
+  --color-forest-800: #19392a;
+  --color-forest-700: #24513b;
+  --color-forest-600: #306a4c;
+  --color-forest-100: #dbe7df;
+
+  /* Ivory and sand: the light surfaces */
+  --color-paper: #fbf9f2;
+  --color-ivory: #f5f2e6;
+  --color-ivory-deep: #ece7d5;
+  --color-sand-light: #e7dcc0;
+  --color-sand: #d8c8a3;
+
+  /* Earth: warm browns for secondary text and details */
+  --color-earth-900: #2a1e15;
+  --color-earth-700: #5a4332;
+  --color-earth-500: #8a6c52;
+
+  /* Gold: used sparingly, for action and emphasis */
+  --color-gold-600: #8a6a2a;
+  --color-gold-500: #b38b3f;
+  --color-gold-400: #cfae6a;
+
+  --color-ink: #10221a;
+  --color-muted: #55645a;
+
+  /* Corner radii by role: images, cards, form controls */
+  --radius-image: 0.875rem;
+  --radius-card: 1.125rem;
+  --radius-field: 0.75rem;
+
+  --shadow-soft: 0 24px 48px -28px rgb(11 26 19 / 0.45);
+  --shadow-panel: 0 32px 64px -32px rgb(11 26 19 / 0.55);
+
+  --ease-soft: cubic-bezier(0.22, 1, 0.36, 1);
+}
+
+@layer base {
+  html {
+    scroll-behavior: smooth;
+    -webkit-text-size-adjust: 100%;
+  }
+
+  @media (prefers-reduced-motion: reduce) {
+    html {
+      scroll-behavior: auto;
+    }
+  }
+
+  body {
+    background: var(--color-ivory);
+    color: var(--color-ink);
+    font-family: var(--font-sans);
+    font-size: 1rem;
+    line-height: 1.65;
+    -webkit-font-smoothing: antialiased;
+    text-rendering: optimizeLegibility;
+  }
+
+  h1,
+  h2,
+  h3,
+  h4 {
+    font-family: var(--font-display);
+    font-weight: 400;
+    font-optical-sizing: auto;
+    letter-spacing: -0.015em;
+    line-height: 1.08;
+    text-wrap: balance;
+  }
+
+  p {
+    text-wrap: pretty;
+  }
+
+  :focus-visible {
+    outline: 2px solid var(--color-gold-500);
+    outline-offset: 3px;
+    border-radius: 4px;
+  }
+
+  ::selection {
+    background: var(--color-gold-400);
+    color: var(--color-forest-950);
+  }
+}
+
+@layer components {
+  .container-page {
+    margin-inline: auto;
+    width: 100%;
+    max-width: 84rem;
+    padding-inline: 1.25rem;
+  }
+  @media (min-width: 640px) {
+    .container-page {
+      padding-inline: 2rem;
+    }
+  }
+  @media (min-width: 1024px) {
+    .container-page {
+      padding-inline: 3rem;
+    }
+  }
+
+  /* Type scale: hero, section heading, card heading, lead paragraph */
+  .type-hero {
+    font-size: clamp(2.9rem, 7.4vw, 6.4rem);
+    line-height: 0.98;
+    letter-spacing: -0.03em;
+    font-weight: 340;
+  }
+  .type-h2 {
+    font-size: clamp(2.1rem, 4.3vw, 3.6rem);
+    line-height: 1.04;
+    letter-spacing: -0.022em;
+    font-weight: 360;
+  }
+  .type-h3 {
+    font-size: clamp(1.45rem, 2.3vw, 1.95rem);
+    line-height: 1.12;
+    letter-spacing: -0.015em;
+    font-weight: 380;
+  }
+  .type-lead {
+    font-size: clamp(1.05rem, 1.6vw, 1.25rem);
+    line-height: 1.6;
+  }
+
+  .section-pad {
+    padding-block: clamp(4.5rem, 9vw, 8rem);
+  }
+}
+
+/* Hide scrollbars on horizontal tab strips without removing scroll */
+.scrollbar-none {
+  scrollbar-width: none;
+}
+.scrollbar-none::-webkit-scrollbar {
+  display: none;
+}
+
+/* Stage 3 additions */
+@keyframes galleryFade {
+  from {
+    opacity: 0;
+    transform: scale(1.02);
+  }
+  to {
+    opacity: 1;
+    transform: scale(1);
+  }
+}
+
+@media (prefers-reduced-motion: reduce) {
+  [class*="galleryFade"] {
+    animation: none !important;
+  }
+}
+
+html {
+  overflow-x: clip;
+}
